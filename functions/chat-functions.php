@@ -264,7 +264,7 @@ if ( ! class_exists( 'Chat_Functions' ) ) {
                 'Channel::TwitterProfile' => 'twitter',
             ];
 
-            return $type_mapping[ $channel_type ] ?? 'chatwoot';
+            return $type_mapping[ $channel_type ?? '' ] ?? 'chatwoot';
         }
     }
 }

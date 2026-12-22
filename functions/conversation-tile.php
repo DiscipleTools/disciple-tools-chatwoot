@@ -342,7 +342,6 @@ class Disciple_Tools_Chatwoot_Conversation_Tile {
         $endpoints_class = new Disciple_Tools_Chatwoot_Endpoints();
         $reflection = new ReflectionClass( $endpoints_class );
         $method = $reflection->getMethod( 'insert_bulk_conversation_messages' );
-        $method->setAccessible( true );
         $result = $method->invoke( $endpoints_class, $messages, $dt_conversation_id, $conversation_type );
 
         if ( is_wp_error( $result ) ) {
